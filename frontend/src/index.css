@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #261912;
+  background: #fbf6ed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container-pad {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-earth-700 px-5 py-3 text-sm font-semibold text-earth-50 transition hover:bg-earth-800 focus:outline-none focus:ring-2 focus:ring-gold;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-earth-300 px-5 py-3 text-sm font-semibold text-earth-700 transition hover:border-earth-700 hover:bg-earth-100;
+}
+
+.input {
+  @apply w-full rounded-xl border border-earth-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/20;
+}
+
+.input-icon {
+  padding-left: 3rem;
+}
+
+.surface {
+  @apply rounded-lg border border-earth-100 bg-white shadow-soft;
+}
