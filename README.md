@@ -1,4 +1,4 @@
-# Monish Handloom
+Handloom
 
 Premium full-stack e-commerce website for an Indian handloom brand.
 
